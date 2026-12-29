@@ -2,9 +2,11 @@
 
 **SEO Sales Specialist at The Required Solutions, Lahore, Pakistan**
 
+Also known as Muhammad Saad Safdar.
+
 I find the right prospects, start the conversation on LinkedIn, email or phone, and turn it into a booked call.
 
-[Website](https://muhammad-saad-randhawa.github.io) | [LinkedIn](https://www.linkedin.com/in/muhammad-saad-683652403/) | [Instagram](https://www.instagram.com/saad_randahwa) | [Facebook](https://www.facebook.com/profile.php?id=61591460426953) | [TikTok](https://www.tiktok.com/@saad.randhawa78)
+[Website](https://muhammad-saad-randhawa.github.io) | [WhatsApp](https://wa.me/923057214212) | [LinkedIn](https://www.linkedin.com/in/muhammad-saad-683652403/)
 
 ## What I do
 
@@ -25,6 +27,10 @@ I find the right prospects, start the conversation on LinkedIn, email or phone, 
 
 ## Tools and languages
 
-**Tools:** LinkedIn, Sales Navigator, spreadsheets, CRM, email marketing tools
+**LinkedIn outreach and automation:** Sales Navigator, Linked Helper, Dripify, SalesRobot
+
+**Email marketing:** Mailmeteor, Instantly
+
+**CRM:** Salesforce, GoHighLevel (GHL)
 
 **Languages:** English, Urdu, Punjabi
